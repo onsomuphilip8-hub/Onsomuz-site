@@ -12,6 +12,135 @@ li {
   border: 1px solid black;
   margin-bottom: 5px;
 }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 750px;
+      margin: 0 auto;
+    }
+
+    /* Navigation Bar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #1e293b;
+      padding: 15px 25px;
+      border-radius: 12px;
+      margin-bottom: 25px;
+      border-bottom: 3px solid #e11d48;
+    }
+
+    nav .logo {
+      font-weight: bold;
+      font-size: 1.2rem;
+      color: #ffffff;
+    }
+
+    nav .nav-links {
+      display: flex;
+      gap: 15px;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: #e11d48;
+    }
+
+    /* Content Cards */
+    .card {
+      background-color: #1e293b;
+      border-radius: 16px;
+      padding: 25px;
+      margin-bottom: 25px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+      color: #f8fafc;
+      border-left: 4px solid #e11d48;
+      padding-left: 12px;
+    }
+
+    p {
+      color: #cbd5e1;
+      margin-bottom: 15px;
+    }
+
+    /* Image Styling */
+    .img-link {
+      display: block;
+      overflow: hidden;
+      border-radius: 12px;
+      margin: 15px 0;
+    }
+
+    img {
+      width: 40%;
+      max-height: 300px;
+      object-fit: cover;
+      border-radius: 12px;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .img-link:hover img {
+      transform: scale(1.02);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      background-color: #e11d48;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 0.95rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: #be123c;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      background-color: #1e293b;
+      padding: 25px;
+      border-radius: 16px;
+      margin-top: 10px;
+    }
+
+
 </style>
     <head>
         <tittle>My First Site</tittle>
@@ -20,7 +149,7 @@ li {
         <a href="https://www.google.com/"
         target="_blank"
         title="Goes to google">
-            click me
+            CLICK ME
             </a>
  <br>
             
@@ -62,6 +191,15 @@ li {
 
             <a href="mailto:onsomuphilip8@gmail.com">
                 <p>email me</p>
+
+ <h2><b>Please visit the about me page and you can contact me, here is the link.</b></h2>
+
+                <br>
+                <a href="about me.html"
+            target="_blank">
+            <p><h3>This is the link to the about panel. CLICK ME</h3></p>
+
+            </a>
 
             </a>
     </body>>
