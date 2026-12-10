@@ -1,6 +1,176 @@
 <!Doctype html>
 <html>
     <head>
+        <style>
+            * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 750px;
+      margin: 0 auto;
+    }
+
+    /* Navigation Bar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #1e293b;
+      padding: 15px 25px;
+      border-radius: 12px;
+      margin-bottom: 25px;
+      border-bottom: 3px solid #e11d48;
+    }
+
+    nav .logo {
+      font-weight: bold;
+      font-size: 1.2rem;
+      color: #ffffff;
+    }
+
+    nav .nav-links {
+      display: flex;
+      gap: 15px;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: #e11d48;
+    }
+
+    /* Cards */
+    .card {
+      background-color: #1e293b;
+      border-radius: 16px;
+      padding: 25px;
+      margin-bottom: 25px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Song Header */
+    .song-header {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .cover-img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+      transition: transform 0.3s ease;
+    }
+
+    .cover-img:hover {
+      transform: scale(1.03);
+    }
+
+    .song-info h1 {
+      font-size: 2rem;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .song-info h3 {
+      font-size: 1.1rem;
+      color: #94a3b8;
+      font-weight: 500;
+      margin-bottom: 16px;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #e11d48;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 0.9rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: #be123c;
+    }
+
+    .btn-secondary {
+      background-color: #334155;
+    }
+
+    .btn-secondary:hover {
+      background-color: #475569;
+    }
+
+    /* Lyrics Section */
+    h2 {
+      font-size: 1.4rem;
+      margin-bottom: 15px;
+      color: #f8fafc;
+      border-left: 4px solid #e11d48;
+      padding-left: 12px;
+    }
+
+    .lyrics-box {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      white-space: pre-wrap;
+      background-color: #0f172a;
+      padding: 20px;
+      border-radius: 12px;
+      color: #e2e8f0;
+      font-size: 0.98rem;
+      line-height: 1.8;
+      max-height: 450px;
+      overflow-y: auto;
+    }
+
+    /* Audio & Video Players */
+    .media-item {
+      margin-bottom: 20px;
+    }
+
+    .media-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .media-label {
+      font-weight: bold;
+      margin-bottom: 8px;
+      color: #cbd5e1;
+    }
+
+    audio, video {
+      width: 100%;
+      border-radius: 10px;
+      outline: none;
+    }
+        </style>
         <tittle>My best song</tittle>
     </head>
     <body>
